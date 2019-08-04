@@ -10,4 +10,4 @@
 >* omogućiti iscrtavanje njihovog izvršavanja
 
 ## Trenutno stanje:
-![](file:///home/ana/Desktop/RG145-vizualizacija-osnovnih-algoritama-za-sortiranja/screenshots/PrviReport.png)
+![Slika](file:///home/ana/Desktop/RG145-vizualizacija-osnovnih-algoritama-za-sortiranja/screenshots/PrviReport.png)

@@ -1,6 +1,6 @@
-## Urađeno za treci izveštaj:
+## Urađeno za treći izveštaj:
 >* Dodat tekst
->* Dodata opcija promene algoritma u toku izvrsavanja animacije
+>* Dodata opcija promene algoritma u toku izvršavanja animacije
 
 ## Plan za sledeći izveštaj:
 >* Dodati kretanje 

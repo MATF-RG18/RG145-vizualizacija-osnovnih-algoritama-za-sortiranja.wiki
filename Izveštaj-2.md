@@ -1,4 +1,4 @@
-## Urađeno za prvi izveštaj:
+## Urađeno za drugi izveštaj:
 >* Dodati algoritmi za sortiranje
 >* Omogućeno njihovo iscrtavanje
 
